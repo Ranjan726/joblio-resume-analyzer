@@ -1,6 +1,0 @@
-{
-  "name": "ResuMate AI",
-  "description": "Your resume. Smarter. Stronger. Career-ready. AI-powered resume analysis, ATS compatibility scoring, skill gap detection, and job description matching.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
